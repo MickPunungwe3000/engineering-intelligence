@@ -1,4 +1,6 @@
-# Episode 01: Controlled tool execution
+# Episode 01: Where AI Fits in a Software System
+
+**EAIP milestone 01:** a deterministic, read-only application tool boundary. See the [capstone roadmap](../../docs/CAPSTONE_ROADMAP.md).
 
 A synthetic example: "Which equipment has a temperature alert, and what is its reading?"
 
